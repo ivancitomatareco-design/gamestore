@@ -1,0 +1,54 @@
+:root { --purple: #8b5cf6; --purple-dark: #7c3aed; }
+.text-purple { color: var(--purple) !important; }
+.border-purple { border-color: var(--purple) !important; }
+.bg-purple { background-color: var(--purple) !important; color: #fff; }
+.btn-purple { background-color: var(--purple); border-color: var(--purple); color: #fff; }
+.btn-purple:hover { background-color: var(--purple-dark); border-color: var(--purple-dark); color: #fff; }
+.carousel-item img { height: 400px; object-fit: cover; filter: brightness(0.6); }
+.carousel-caption { background: rgba(0,0,0,.45); border-radius: .5rem; padding: .5rem 1rem; }
+.card { transition: transform .2s; }
+.card:hover { transform: translateY(-5px); }
+@media (max-width: 576px) { .carousel-item img { height: 250px; } }
+
+.card-img-top { height: 220px; object-fit: cover; }
+
+/* ===== MODO MÓVIL ===== */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; padding-bottom: env(safe-area-inset-bottom); }
+.creditos img { object-fit: cover; }
+
+/* Botones y enlaces cómodos para el dedo (mínimo ~44px) */
+.btn-comprar { min-height: 44px; }
+.navbar .nav-link, .dropdown-item { padding-top: .65rem; padding-bottom: .65rem; }
+footer li a { display: inline-block; padding: .35rem 0; }
+
+/* Menú desplegado en celular: ocupa todo el ancho y se puede desplazar */
+@media (max-width: 991.98px) {
+  .navbar-collapse { max-height: calc(100vh - 70px); overflow-y: auto; padding-bottom: .5rem; }
+  .dropdown-menu { border: 0; background: rgba(255,255,255,.05); }
+}
+
+/* Celulares */
+@media (max-width: 575.98px) {
+  .carousel-item img { height: 220px; }
+  .carousel-caption { left: 8%; right: 8%; bottom: 2.2rem; padding: .35rem .6rem; }
+  .carousel-caption h2 { font-size: 1.1rem; margin-bottom: 0; }
+  .carousel-caption p { display: none; }
+  main h2 { font-size: 1.4rem; }
+
+  /* Tarjetas compactas en 2 columnas */
+  .card-img-top { height: 120px; }
+  .card-body { padding: .75rem; }
+  .card-title { font-size: 1rem; }
+  .card-text { font-size: .8rem; margin-bottom: .5rem; }
+  .card .fs-4 { font-size: 1.1rem !important; }
+  .btn-comprar { width: 100%; font-size: .9rem; }
+  .card:hover { transform: none; }
+  footer { text-align: center; }
+}
+
+/* Pantallas muy angostas (<360px): una sola columna */
+@media (max-width: 359.98px) {
+  .row-cols-2 > * { flex: 0 0 100%; max-width: 100%; }
+  .card-img-top { height: 170px; }
+}
